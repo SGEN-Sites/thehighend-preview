@@ -6,7 +6,7 @@ A design proposal for The High End Dispensary, a licensed cannabis dispensary at
 
 ## What works for real
 - Every Order button opens that product on the store's live menu (Carrot) in a new tab.
-- Live chat, the two app store links, the phone number and directions.
+- Live chat, the Google Play link, the phone number and directions.
 - Search, categories, sizes, brands, deals, filters and sorting. A filtered list has its own link, so it can be shared.
 
 ## What is a demonstration
